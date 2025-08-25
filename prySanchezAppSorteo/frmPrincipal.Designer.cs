@@ -39,12 +39,13 @@
             // 
             // btnRegistrar
             // 
-            btnRegistrar.Location = new Point(221, 197);
+            btnRegistrar.Location = new Point(126, 195);
             btnRegistrar.Name = "btnRegistrar";
             btnRegistrar.Size = new Size(164, 46);
             btnRegistrar.TabIndex = 0;
             btnRegistrar.Text = "Registrar";
-            btnRegistrar.UseVisualStyleBackColor = true; 
+            btnRegistrar.UseVisualStyleBackColor = true;
+            btnRegistrar.Click += this.btnRegistrar_Click;
             // 
             // lblNombre
             // 
